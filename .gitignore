@@ -1,0 +1,60 @@
+﻿# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Exclude problematic long filename
+**/PD - Collab TPU - setiment_based_product_recommendation_system_sbprs_capstone.ipynb
+
+# Large files (>50MB) - excluded from GitHub
+PGDDS-Capstone-Project-main.zip
+eye-for-blind-capstone-main.zip
+MLOps/Car_Damage_Detection-master.zip
+MLOps/Codepro-EdTech-Lead-Scoring-Classification-MLOps-Assignment-master.zip
+News-Recommendation-System-master.zip
+Capstone-Project---Style-Transfer-using-GAN-main.zip
+capstone-predict-sales-master.zip
+sentiment_based_product_recommendation_system-main.zip
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
